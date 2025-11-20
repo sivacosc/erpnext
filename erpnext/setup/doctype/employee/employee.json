@@ -725,6 +725,29 @@
    "options": "salary_currency"
   },
   {
+   "collapsible": 1,
+   "fieldname": "biometric_security_section",
+   "fieldtype": "Section Break",
+   "label": "Biometric Security & Verification Status"
+  },
+  {
+   "fieldname": "security_summary_html",
+   "fieldtype": "HTML",
+   "label": "Security Summary",
+   "options": "<div class=\"security-summary-loading\">Loading security data...</div>"
+  },
+  {
+   "fieldname": "security_section_break",
+   "fieldtype": "Section Break",
+   "label": "Check-in History & Verification"
+  },
+  {
+   "fieldname": "checkin_history_html",
+   "fieldtype": "HTML",
+   "label": "Recent Check-ins",
+   "options": "<div class=\"checkin-history-loading\">Loading check-in history...</div>"
+  },
+  {
    "fieldname": "basic_details_tab",
    "fieldtype": "Tab Break",
    "label": "Overview"
@@ -822,7 +845,23 @@
  "idx": 24,
  "image_field": "image",
  "is_tree": 1,
- "links": [],
+ "links": [
+  {
+   "group": "Biometric Authentication",
+   "link_doctype": "Employee WebAuthn Credential",
+   "link_fieldname": "employee"
+  },
+  {
+   "group": "Biometric Authentication",
+   "link_doctype": "Employee Device",
+   "link_fieldname": "employee"
+  },
+  {
+   "group": "Attendance",
+   "link_doctype": "Employee Checkin",
+   "link_fieldname": "employee"
+  }
+ ],
  "modified": "2025-08-29 11:52:12.819878",
  "modified_by": "Administrator",
  "module": "Setup",

@@ -1,0 +1,98 @@
+/* Enhanced contrast for Check-in History & Verification table */
+
+/* Darker header background with white text */
+.checkin-history-table .thead-light th {
+    background-color: #495057 !important;
+    color: #ffffff !important;
+    font-weight: 600;
+    border-color: #dee2e6 !important;
+}
+
+/* Improve text-muted contrast - use darker gray */
+.checkin-history-table .text-muted {
+    color: #495057 !important;
+    font-weight: 500;
+}
+
+/* Ensure small text is readable */
+.checkin-history-table small {
+    font-size: 0.875rem;
+    color: #212529;
+}
+
+/* Badge contrast improvements */
+.checkin-history-table .badge-warning {
+    background-color: #e67e22 !important;  /* Darker orange for better contrast */
+    color: #ffffff !important;
+}
+
+.checkin-history-table .badge-secondary {
+    background-color: #6c757d !important;
+    color: #ffffff !important;
+}
+
+.checkin-history-table .badge-success {
+    background-color: #28a745 !important;
+    color: #ffffff !important;
+}
+
+.checkin-history-table .badge-danger {
+    background-color: #dc3545 !important;
+    color: #ffffff !important;
+}
+
+.checkin-history-table .badge-primary {
+    background-color: #007bff !important;
+    color: #ffffff !important;
+}
+
+/* Table warning row contrast - ensure dark text on light background */
+.checkin-history-table .table-warning {
+    background-color: #fff3cd !important;
+}
+
+.checkin-history-table .table-warning td {
+    color: #212529 !important;
+}
+
+/* Link color enhancement for better contrast */
+.checkin-history-table a {
+    color: #0056b3 !important;
+    font-weight: 500;
+}
+
+.checkin-history-table a:hover {
+    color: #003d82 !important;
+    text-decoration: underline;
+}
+
+/* Improve checkmark and X mark visibility */
+.checkin-history-table .text-success {
+    color: #28a745 !important;
+    font-weight: 700;
+}
+
+.checkin-history-table .text-danger {
+    color: #dc3545 !important;
+    font-weight: 700;
+}
+
+/* Table body text - ensure sufficient contrast */
+.checkin-history-table tbody td {
+    color: #212529 !important;
+}
+
+/* Table hover effect with better contrast */
+.checkin-history-table .table-hover tbody tr:hover {
+    background-color: #f8f9fa !important;
+}
+
+/* Ensure table borders are visible */
+.checkin-history-table table {
+    border-color: #dee2e6 !important;
+}
+
+.checkin-history-table th,
+.checkin-history-table td {
+    border-color: #dee2e6 !important;
+}
